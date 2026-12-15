@@ -27,7 +27,7 @@ A modern movie and TV show streaming discovery app built with **React 18**, **Vi
 - **Continue Watching** — Automatically tracks your viewing progress and displays a quick-resume row on the homepage seamlessly synced with Firestore
 - **Dynamic SEO** — Auto-generated layout meta tags, and page titles updating dynamically per context
 
----
+----
 
 ## Tech Stack
 
