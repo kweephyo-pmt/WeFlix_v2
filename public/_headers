@@ -1,0 +1,8 @@
+/sw.js
+  Service-Worker-Allowed: /
+  Content-Type: application/javascript
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/*
+  Permissions-Policy: fullscreen=*, picture-in-picture=*, autoplay=*, encrypted-media=*, screen-wake-lock=*
+  Feature-Policy: fullscreen *; picture-in-picture *; autoplay *; encrypted-media *
